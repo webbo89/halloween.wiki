@@ -7,7 +7,7 @@
 
 ![](1.png)
 
-Paste in this link: https://github.com/webbo89/cfg-halloween
+Paste in this link: https://github.com/webbo89/halloween.git
 
 
 ![](2.png)
